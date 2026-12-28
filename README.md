@@ -2,7 +2,7 @@
 
 ![Tawny: the light browser that steps back while you play. Free for Windows](pictures/cover.jpg)
 
-Tawny is a lightweight, private Chromium browser for Windows, made for people who play on the same PC. It keeps memory use low, holds back while a game is running, and works with Chrome extensions.
+Tawny is a lightweight, private Chromium browser for Windows, for gamers and for anyone who values privacy. It keeps memory use low, holds back while a game is running, was as fast as Chrome in our speed test, and works with Chrome extensions.
 
 **[Download the newest version](https://github.com/seed-png/tawny-browser/releases)** · **[Website: portalowl.com/tawny](https://portalowl.com/tawny)**
 
