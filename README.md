@@ -1,14 +1,14 @@
 # Tawny
 
-![Tawny: the light browser that steps back while you play. Free for Windows](pictures/cover.jpg)
+![Tawny: the light, private browser for gamers and everyone else. Free for Windows](pictures/cover.jpg)
 
-Tawny is a lightweight, private Chromium browser for Windows, for privacy-driven people and gamers. It keeps memory use low, holds back while a game is running, was as fast as Chrome in our speed test, and works with Chrome extensions.
+**The light, private Chromium browser for gamers and everyone else.** No tracking, and ads and pop-ups are blocked. In our test it used **1/5 of Chrome's memory** and was just as fast. It holds back while a game is running, and works with your Chrome extensions.
 
-**[Download the newest version](https://github.com/seed-png/tawny-browser/releases)** · **[Website: portalowl.com/tawny](https://portalowl.com/tawny)**
+**[Download the newest version](https://github.com/seed-png/tawny-browser/releases)** · **[Tawny's page](https://portalowl.com/tawny)** · **[Website: portalowl.com](https://portalowl.com)**
 
 ## What it does
 
-- **Uses less memory.** Tabs you haven't used for 15 minutes go to sleep, and wake up when you come back.
+- **Uses less memory:** 1/5 of what Chrome used in [our test](#memory-measured). Tabs you haven't used for 15 minutes go to sleep, and wake up when you come back.
 - **Game mode.** While a game fills the screen, Tawny keeps to a small part of your processor and lets the game go first for graphics and memory. You choose how much.
 - **Blocks ads and trackers** with uBlock Origin Lite, in incognito windows too.
 - **Blocks pop-ups** and third-party cookies.
@@ -27,6 +27,8 @@ Tawny is a lightweight, private Chromium browser for Windows, for privacy-driven
 | --- | --- |
 | Tawny | 234 MB |
 | Chrome | 1,163 MB |
+
+That is about 1/5 of Chrome's memory.
 
 We measured this on one PC (Ryzen 7 7800X3D, 32 GB) on December 26, 2026. Your numbers will differ with your tabs and extensions. In the speed test Speedometer 3.1, both were equal: 36.5 and 36.7.
 
