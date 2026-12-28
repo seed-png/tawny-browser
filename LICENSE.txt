@@ -1,0 +1,33 @@
+Tawny - Licence Agreement
+28 December 2026
+
+This is an agreement between you and BadAss Studios ("we", "us"). By installing or using Tawny you accept it. If you do not accept it, do not install or use the program.
+
+1. What you may do
+Tawny is free. You may install and use it on as many of your computers as you like, at home or at work, for as long as you like.
+
+2. What you may not do
+You may not sell Tawny, pass on a changed version of it, or present it as your own. You may share the unchanged installer or, better, the link to portalowl.com. Where the law or the licence of an included component allows you more, that stays in force.
+
+3. Parts made by others
+Tawny contains open-source software. Each part has its own licence, which comes with the program (open chrome://credits in Tawny). Those licences apply to those parts, and nothing in this agreement limits the rights they give you.
+
+4. AI agents
+Tawny can let AI agents that you connect open pages, read, click and type. Only connect agents that you trust. You can remove them at any time.
+
+5. Websites and extensions
+Websites and extensions are made by others and have their own rules. You decide which ones you use.
+
+6. No warranty
+Tawny is provided "as is" and "as available". As far as the law allows, we give no warranty of any kind, whether express or implied, including that the program is free of errors, that it will always be available, or that it is fit for a particular purpose.
+
+7. Limit of liability
+As far as the law allows, we are not liable for any loss or damage that comes from installing, using or not being able to use Tawny, including lost data, lost profits or damage to a computer. Nothing in this agreement limits liability that cannot be limited by law, or rights that you have as a consumer.
+
+8. Updates and end
+We may change Tawny or stop offering it. You may end this agreement at any time by removing the program. It ends by itself if you break it. Sections 5, 6 and 7 remain in force.
+
+9. Trademarks
+Tawny is not made, endorsed or sponsored by Google, Microsoft or any other company named in the program. Their names belong to them.
+
+Questions: see the contact address on portalowl.com
