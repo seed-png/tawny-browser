@@ -14,8 +14,9 @@
 - **Blocks pop-ups** and third-party cookies.
 - **Incognito windows** are one click away on the start page, or press Ctrl+Shift+N.
 - **Chrome extensions.** Add them from the Chrome Web Store.
+- **Remembers your passwords,** if you say yes when it asks. They are saved on your PC only, and you can import yours from Chrome.
 - **No tracking and no account.** What you do in Tawny isn't sent to us.
-- **Works with AI agents.** Connect Claude Code, Codex or Cursor with one click. The agent gets its own empty browser, unless you decide otherwise.
+- **Works with AI agents.** Connect Claude Code, Codex or Cursor with one click. The agent gets its own empty browser, unless you decide otherwise. If you allow it, Tawny can sign in to a site for the agent without showing it your password.
 
 | Game mode | Incognito |
 | --- | --- |
@@ -36,7 +37,7 @@ We measured this on one PC (Ryzen 7 7800X3D, 32 GB) on December 26, 2026. Your n
 
 Tawny needs 64-bit Windows 10 or 11. It installs for your user only and doesn't need administrator rights.
 
-1. Download `Tawny-Setup-0.1.0.exe` from [Releases](https://github.com/seed-png/tawny-browser/releases) and open it.
+1. Download `Tawny-Setup-0.2.0.exe` from [Releases](https://github.com/seed-png/tawny-browser/releases) and open it.
 2. We don't pay for a certificate, so Windows can say "Windows protected your PC". Select **More info**, then **Run anyway**. If Smart App Control is on in Windows 11, it can block the setup without that button.
 
 Each release has a `SHA256SUMS` file, so you can check that your download is the real one.
